@@ -61,7 +61,7 @@ Curated list of Uzbek Telegram dev groups
 - [@graphql_uz](https://t.me/graphql_uz)
 
 ## Linux
-
+- [@xinux] (https://t.me/xinux)
 - [@xinuxuz](https://t.me/xinuxuz)
 - [@linuxiston](https://t.me/linuxiston)
 - [@linux_uzbek](https://t.me/linux_uzbek)
